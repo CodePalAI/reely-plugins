@@ -1,0 +1,18 @@
+{
+  "name": "reely",
+  "displayName": "Reely",
+  "version": "1.1.0",
+  "description": "Vertical reels with captions and an opening title from your videos in Hebrew, English, Russian or Arabic, in your own Reely account. Every render is priced in shekels and waits for your yes before anything is charged.",
+  "author": {
+    "name": "Reely",
+    "email": "support@reely.co.il",
+    "url": "https://reely.co.il"
+  },
+  "homepage": "https://app.reely.co.il/developers/docs/mcp",
+  "repository": "https://github.com/CodePalAI/reely-plugins",
+  "keywords": ["video", "reels", "hebrew", "captions", "subtitles", "mcp"],
+  "icon": "./assets/icon.png",
+  "documentationUrl": "https://app.reely.co.il/developers/docs/mcp",
+  "privacyPolicyUrl": "https://reely.co.il/privacy",
+  "termsOfServiceUrl": "https://reely.co.il/terms"
+}

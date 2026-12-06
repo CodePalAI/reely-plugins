@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "reely": {
+      "type": "http",
+      "url": "https://app.reely.co.il/mcp"
+    }
+  }
+}

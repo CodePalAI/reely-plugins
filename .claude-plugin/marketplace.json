@@ -1,0 +1,18 @@
+{
+  "name": "reely",
+  "owner": {
+    "name": "Reely",
+    "email": "support@reely.co.il",
+    "url": "https://reely.co.il"
+  },
+  "description": "Reely for Claude: vertical reels with captions from your videos in Hebrew, English, Russian or Arabic, priced in shekels before anything is charged.",
+  "plugins": [
+    {
+      "name": "reely",
+      "source": "./plugins/reely",
+      "description": "Turn a video in Hebrew, English, Russian or Arabic into a vertical reel with captions and an opening title, in your own Reely account.",
+      "category": "media",
+      "tags": ["video", "reels", "hebrew", "captions", "mcp"]
+    }
+  ]
+}
